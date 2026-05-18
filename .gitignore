@@ -1,0 +1,9 @@
+bin/
+*.exe
+*.log
+.DS_Store
+.vscode/
+.idea/
+certs/
+*.srl
+*.csr
